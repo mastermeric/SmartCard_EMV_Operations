@@ -1,3 +1,4 @@
 # SmartCard_EMV_Operations
 
-A SCard tool designed for APDU command executions.
+Low-level chip communication utility for Visa/Mastercard. 
+SCard tool designed for APDU command executions.
